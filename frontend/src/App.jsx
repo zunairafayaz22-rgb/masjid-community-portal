@@ -10,14 +10,16 @@ function AppLayout() {
   const { darkMode } = useAuth();
   return (
     <div className={darkMode ? 'dark' : ''}>
-      <div className="min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-900 dark:text-slate-100 transition-colors">
+      <div className="min-h-screen bg-[#FAF7F2] text-[#1C1917] dark:bg-[#121110] dark:text-[#F5F2EB] transition-colors duration-300 selection:bg-[#B48A3E]/20">
         <Navbar />
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/timetable" element={<Timetable />} />
-          <Route path="/login" element={<Login />} />
-          <Route path="/register" element={<Register />} />
-        </Routes>
+        <main className="pb-16">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/timetable" element={<Timetable />} />
+            <Route path="/login" element={<Login />} />
+            <Route path="/register" element={<Register />} />
+          </Routes>
+        </main>
       </div>
     </div>
   );
